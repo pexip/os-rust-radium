@@ -7,8 +7,9 @@ Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.60) <!nocheck>,
  libstd-rust-dev <!nocheck>,
  librust-cfg-if-1+default-dev <!nocheck>
-Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
-Uploaders:
+Maintainer: Pexip AS <packaging@pexip.com>
+XSBC-Pexip-Original-Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+XSBC-Pexip-Original-Uploaders:
  Josenilson Ferreira da Silva <nilsonfsilva@hotmail.com>
 Standards-Version: 4.7.2
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/radium]
@@ -16,6 +17,7 @@ Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/ra
 Homepage: https://ferrilab.github.io/ferrilab
 X-Cargo-Crate: radium
 Rules-Requires-Root: no
+XS-Pexip-Upstream: http://deb.debian.org/debian/ forky
 
 Package: librust-radium-dev
 Architecture: any

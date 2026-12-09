@@ -1,3 +1,9 @@
+rust-radium (1.1.1-1+deb14u0+pexip25u1) pexip-trixie; urgency=medium
+
+  * Prepare Pexip packaging
+
+ -- Huw Jones <huw@pexip.com>  Wed, 09 Dec 2026 11:21:32 +0000
+
 rust-radium (1.1.1-1) unstable; urgency=medium
 
   * Team upload.
